@@ -1,0 +1,121 @@
+{
+ "EMSR147": {
+  "scenes": 18,
+  "water": 249449,
+  "conf1": 0,
+  "sus2": 3763,
+  "evmask": 572326
+ },
+ "EMSR154": {
+  "scenes": 8,
+  "water": 137510,
+  "conf1": 0,
+  "sus2": 6365,
+  "evmask": 32367
+ },
+ "EMSR468": {
+  "scenes": 6,
+  "water": 134734,
+  "conf1": 506,
+  "sus2": 78019,
+  "evmask": 2431792
+ },
+ "EMSR520": {
+  "scenes": 8,
+  "water": 127972,
+  "conf1": 0,
+  "sus2": 34925,
+  "evmask": 941137
+ },
+ "EMSR321": {
+  "scenes": 5,
+  "water": 123162,
+  "conf1": 0,
+  "sus2": 61718,
+  "evmask": 856529
+ },
+ "EMSR548": {
+  "scenes": 4,
+  "water": 93332,
+  "conf1": 0,
+  "sus2": 83528,
+  "evmask": 1939708
+ },
+ "EMSR456": {
+  "scenes": 2,
+  "water": 90139,
+  "conf1": 0,
+  "sus2": 0,
+  "evmask": 331
+ },
+ "EMSR151": {
+  "scenes": 7,
+  "water": 82098,
+  "conf1": 0,
+  "sus2": 298,
+  "evmask": 33322
+ },
+ "EMSR411": {
+  "scenes": 3,
+  "water": 55297,
+  "conf1": 0,
+  "sus2": 51733,
+  "evmask": 154651
+ },
+ "EMSR330": {
+  "scenes": 2,
+  "water": 45498,
+  "conf1": 0,
+  "sus2": 44167,
+  "evmask": 603088
+ },
+ "EMSR268": {
+  "scenes": 5,
+  "water": 37549,
+  "conf1": 0,
+  "sus2": 23296,
+  "evmask": 1197242
+ },
+ "EMSR166": {
+  "scenes": 6,
+  "water": 34274,
+  "conf1": 0,
+  "sus2": 6208,
+  "evmask": 1316254
+ },
+ "EMSR502": {
+  "scenes": 5,
+  "water": 27010,
+  "conf1": 256,
+  "sus2": 2698,
+  "evmask": 230835
+ },
+ "EMSR498": {
+  "scenes": 2,
+  "water": 26138,
+  "conf1": 0,
+  "sus2": 11926,
+  "evmask": 101044
+ },
+ "EMSR141": {
+  "scenes": 1,
+  "water": 7481,
+  "conf1": 0,
+  "sus2": 5096,
+  "evmask": 1046284
+ },
+ "EMSR287": {
+  "scenes": 1,
+  "water": 745,
+  "conf1": 0,
+  "sus2": 0,
+  "evmask": 114248
+ },
+ "EMSR496": {
+  "scenes": 1,
+  "water": 648,
+  "conf1": 0,
+  "sus2": 647,
+  "evmask": 41644
+ }
+}
